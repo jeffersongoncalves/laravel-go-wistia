@@ -2,6 +2,10 @@
 
 # Laravel Go Wistia
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-wistia?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-wistia/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-wistia/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-wistia/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-wistia?style=flat-square)](LICENSE.md)
+
 [Wistia Data API v1](https://docs.wistia.com/docs/data-api) client for [Laravel for Go](https://go.laravel.com): account, projects, medias, stats, visitors, events and captions.
 
 Go port of [jeffersongoncalves/laravel-wistia](https://github.com/jeffersongoncalves/laravel-wistia).
